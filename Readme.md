@@ -89,12 +89,12 @@ Developer dev = Developer.builder()
 ## GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="160" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=github_dark&hide_border=true" height="160" alt="Top languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=magardeyash&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="160" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=magardeyash&layout=compact&theme=github_dark&hide_border=true" height="160" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=magardeyash&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
 </p>
 
 ---
