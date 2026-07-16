@@ -73,16 +73,14 @@ Developer dev = Developer.builder()
 ## Projects
 
 ### 🔵 Spring Boot projects
-| Project | Description | Stack |
+| Project | Description | 
 |---------|-------------|-------|
-| [project-name](https://github.com/yourusername/project) | Short description of what it does | Spring Boot · JPA · MySQL |
-| [project-name](https://github.com/yourusername/project) | Short description of what it does | Spring Boot · Security · JWT |
+| [OfflineUPI - Simulation](https://github.com/magardeyash/offlineupi) | It simulates how digital payments can be securely conducted without any internet connectivity on the sender's device | 
 
 ### 🟢 MERN projects
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [project-name](https://github.com/yourusername/project) | Short description of what it does | React · Node.js · MongoDB |
-| [project-name](https://github.com/yourusername/project) | Short description of what it does | React · Express · MongoDB |
+| Project | Description |
+|---------|-------------|
+| [project-name](https://github.com/magardeyash/contesthub) | Consolidates all contest information and platform ratings into a single, centralized dashboard | 
 
 ---
 
