@@ -74,13 +74,13 @@ Developer dev = Developer.builder()
 
 ### 🔵 Spring Boot projects
 | Project | Description | 
-|---------|-------------|-------|
+|---------|-------------|
 | [OfflineUPI - Simulation](https://github.com/magardeyash/offlineupi) | It simulates how digital payments can be securely conducted without any internet connectivity on the sender's device | 
 
 ### 🟢 MERN projects
 | Project | Description |
 |---------|-------------|
-| [project-name](https://github.com/magardeyash/contesthub) | Consolidates all contest information and platform ratings into a single, centralized dashboard | 
+| [ContestHub](https://github.com/magardeyash/contesthub) | Consolidates all contest information and platform ratings into a single, centralized dashboard | 
 
 ---
 
