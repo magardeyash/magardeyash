@@ -1,89 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="468" viewBox="0 0 440 468" fill="none" role="img" aria-label="Yash Magarde — Backend Systems &amp; AI Engineer. Java 21, Spring Boot, TypeScript, Next.js, C++17, Python.">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="548" viewBox="0 0 440 548" fill="none" role="img" aria-label="Yash Magarde — Backend engineer &amp; curious builder of unusual things.">
   <defs>
-    <pattern id="hg-light-m" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="11.0" cy="11.0" r="1.05" fill="#C7D6EC" opacity="0.55"/>
-    </pattern>
-    <radialGradient id="glowA-light" cx="80%" cy="48%" r="48%">
-      <stop offset="0%" stop-color="#1546C7" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#1546C7" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowB-light" cx="22%" cy="15%" r="50%">
-      <stop offset="0%" stop-color="#027DA8" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#027DA8" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="accentBar-light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1546C7"/>
-      <stop offset="100%" stop-color="#027DA8"/>
-    </linearGradient>
-    <clipPath id="heroClip-light-m">
-      <rect x="0.5" y="0.5" width="439" height="467" rx="16"/>
+    <filter id="grain-hero-m-light" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="g"/>
+      <feComponentTransfer in="g" result="a">
+        <feFuncA type="linear" slope="0.032"/>
+      </feComponentTransfer>
+    </filter>
+    <clipPath id="clip-hero-m-light">
+      <rect x="0.5" y="0.5" width="439" height="547" rx="14"/>
     </clipPath>
+    <clipPath id="arch-hero-m-light">
+      <path d="M90,506 L90,388 A130,88 0 0,1 350,388 L350,506 Z"/>
+    </clipPath>
+    <linearGradient id="sky-hero-m-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DCE7F7"/>
+      <stop offset="100%" stop-color="#F1ECE0"/>
+    </linearGradient>
   </defs>
   <style>
-    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
-    @keyframes flowDash { from { stroke-dashoffset: 60; } to { stroke-dashoffset: 0; } }
-    @keyframes flowDashSlow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 80; } }
-    @keyframes ringPulse { 0%, 100% { opacity: 0.18; } 50% { opacity: 0.65; } }
-    .blink { animation: pulseDot 2.1s ease-in-out infinite; }
-    .flow { stroke-dasharray: 7 13; animation: flowDash 2.6s linear infinite; }
-    .flow-rev { stroke-dasharray: 5 15; animation: flowDashSlow 3.4s linear infinite; }
-    .ring { animation: ringPulse 2.8s ease-in-out infinite; }
-    .ring-d { animation: ringPulse 2.8s ease-in-out 1.4s infinite; }
+    @keyframes driftSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes driftAlt  { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(3px); } }
+    @keyframes shimmer   { 0%, 100% { opacity: 0.92; } 50% { opacity: 0.55; } }
+    .drift1 { animation: driftSlow 6.5s ease-in-out infinite; }
+    .drift2 { animation: driftAlt  7.8s ease-in-out infinite; }
+    .twink  { animation: shimmer   4.2s ease-in-out infinite; }
   </style>
-  <rect x="0.5" y="0.5" width="439" height="467" rx="16" fill="#F5F8FE" stroke="#D2DFEF" stroke-width="1"/>
-  <rect x="1" y="1" width="438" height="466" rx="15" fill="url(#hg-light-m)"/>
-  <rect x="1" y="1" width="438" height="466" rx="15" fill="url(#glowA-light)"/>
-  <rect x="0" y="0" width="440" height="4" fill="url(#accentBar-light)" clip-path="url(#heroClip-light-m)"/>
-
-  <circle cx="30" cy="34" r="3.5" fill="#0284A8" class="blink"/>
-  <text x="41" y="37" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#027DA8">SYS.ONLINE</text>
-  <rect x="304" y="23" width="112" height="22" rx="11" fill="#E1F3FA" stroke="#9AD1E6" stroke-width="1"/>
-  <text x="360" y="37" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="700" letter-spacing="0.9" fill="#0284A8">OPEN TO WORK</text>
-  <line x1="24" y1="54" x2="416" y2="54" stroke="#D2DFEF" stroke-width="1"/>
-
-  <text x="24" y="106" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1.2" fill="#0B1528">Yash Magarde</text>
-  <text x="24" y="135" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1546C7">Backend Systems &amp; AI Engineer</text>
-  <text x="24" y="166" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#425573">Loves to try different and unique stuff —</text>
-  <text x="24" y="186" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#425573">from C++ LSM engines to autonomous AI agents.</text>
-
-  <rect x="24" y="210" width="128" height="25" rx="6" fill="#E9F0FC" stroke="#9AB6E0" stroke-width="1"/>
-  <text x="88" y="226" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#425573">JAVA 21 · SPRING</text>
-  <rect x="160" y="210" width="128" height="25" rx="6" fill="#E9F0FC" stroke="#9AB6E0" stroke-width="1"/>
-  <text x="224" y="226" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#425573">TS · NEXT.JS</text>
-  <rect x="296" y="210" width="120" height="25" rx="6" fill="#E9F0FC" stroke="#9AB6E0" stroke-width="1"/>
-  <text x="356" y="226" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#425573">C++17 · PYTHON</text>
-
-  <text x="24" y="258" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" letter-spacing="0.8" fill="#687C9C">MAGARDEYASH  ·  EST. DEC 2023</text>
-  <rect x="24" y="276" width="392" height="166" rx="12" fill="#FFFFFF" stroke="#D2DFEF" stroke-width="1"/>
-  <path d="M24,285 L24,276 L33,276 M407,276 L416,276 L416,285 M24,433 L24,442 L33,442 M407,442 L416,442 L416,433" stroke="#027DA8" stroke-width="1.2" stroke-linecap="square" opacity="0.72"/>
-
-  <text x="38" y="296" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" letter-spacing="1.1" fill="#687C9C">TOPOLOGY // ACTIVE</text>
-  <circle cx="400" cy="292" r="3" fill="#0284A8" class="blink"/>
-  <line x1="220" y1="326" x2="88" y2="366" stroke="#9AB6E0" stroke-width="1.1" opacity="0.5"/>
-  <line x1="220" y1="326" x2="88" y2="366" stroke="#1546C7" stroke-width="1.5" opacity="0.85" class="flow"/>
-  <line x1="220" y1="326" x2="352" y2="366" stroke="#9AB6E0" stroke-width="1.1" opacity="0.5"/>
-  <line x1="220" y1="326" x2="352" y2="366" stroke="#027DA8" stroke-width="1.5" opacity="0.85" class="flow-rev"/>
-  <line x1="88" y1="366" x2="352" y2="366" stroke="#9AB6E0" stroke-width="1.1" opacity="0.5"/>
-  <line x1="88" y1="366" x2="352" y2="366" stroke="#027DA8" stroke-width="1.5" opacity="0.85" class="flow"/>
-  <line x1="88" y1="366" x2="150" y2="408" stroke="#9AB6E0" stroke-width="1.1" opacity="0.5"/>
-  <line x1="88" y1="366" x2="150" y2="408" stroke="#1546C7" stroke-width="1.5" opacity="0.85" class="flow-rev"/>
-  <line x1="352" y1="366" x2="290" y2="408" stroke="#9AB6E0" stroke-width="1.1" opacity="0.5"/>
-  <line x1="352" y1="366" x2="290" y2="408" stroke="#1546C7" stroke-width="1.5" opacity="0.85" class="flow"/>
-  <line x1="150" y1="408" x2="290" y2="408" stroke="#9AB6E0" stroke-width="1.1" opacity="0.5"/>
-  <line x1="150" y1="408" x2="290" y2="408" stroke="#027DA8" stroke-width="1.5" opacity="0.85" class="flow-rev"/>
-  <rect x="188" y="311" width="64" height="30" rx="6" fill="#EFF4FC" stroke="#1546C7" stroke-width="1.2"/>
-  <text x="220" y="325" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="700" fill="#0B1528">API</text>
-  <text x="220" y="335" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="7.5" fill="#687C9C">Gateway</text>
-  <rect x="56" y="351" width="64" height="30" rx="6" fill="#EFF4FC" stroke="#027DA8" stroke-width="1.2"/>
-  <text x="88" y="365" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="700" fill="#0B1528">AGENT</text>
-  <text x="88" y="375" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="7.5" fill="#687C9C">Spring AI</text>
-  <rect x="320" y="351" width="64" height="30" rx="6" fill="#EFF4FC" stroke="#027DA8" stroke-width="1.2"/>
-  <text x="352" y="365" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="700" fill="#0B1528">PGVEC</text>
-  <text x="352" y="375" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="7.5" fill="#687C9C">Runbooks</text>
-  <rect x="118" y="393" width="64" height="30" rx="6" fill="#EFF4FC" stroke="#1546C7" stroke-width="1.2"/>
-  <text x="150" y="407" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="700" fill="#0B1528">REDIS</text>
-  <text x="150" y="417" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="7.5" fill="#687C9C">Queue</text>
-  <rect x="258" y="393" width="64" height="30" rx="6" fill="#EFF4FC" stroke="#1546C7" stroke-width="1.2"/>
-  <text x="290" y="407" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="700" fill="#0B1528">LSM</text>
-  <text x="290" y="417" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="7.5" fill="#687C9C">C++17 KV</text>
+  <rect x="0.5" y="0.5" width="439" height="547" rx="14" fill="#FAF7F0" stroke="#D5CEBF" stroke-width="1"/>
+  <rect x="1" y="1" width="438" height="546" rx="13" filter="url(#grain-hero-m-light)" opacity="0.9"/>
+  <text x="26" y="34" font-family="Gill Sans MT, Optima, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2" fill="#1B448F">FIELD NOTES  ·  MAGARDEYASH</text>
+  <line x1="26" y1="45" x2="414" y2="45" stroke="#D5CEBF" stroke-width="0.9"/>
+  <text x="26" y="106" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-size="50" font-weight="700" letter-spacing="-0.8" fill="#162033">Yash</text>
+  <text x="28" y="152" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-style="italic" font-size="44" fill="#1B448F">Magarde</text>
+  <line x1="28" y1="173" x2="82" y2="173" stroke="#C87D28" stroke-width="2" stroke-linecap="round"/>
+  <path d="M94,170 L97,173 L94,176 L91,173 Z" fill="#C87D28"/>
+  <text x="28" y="200" font-family="Gill Sans MT, Optima, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#162033">Backend engineer &amp; curious builder.</text>
+  <text x="28" y="222" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-size="13" fill="#4A566E">Storage engines, offline meshes, and on-call</text>
+  <text x="28" y="241" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-size="13" fill="#4A566E">AI agents that refuse to guess.</text>
+  <circle cx="32" cy="268" r="3" fill="#C87D28"/>
+  <text x="42" y="272" font-family="Gill Sans MT, Optima, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.8" fill="#4A566E">Open to backend, systems &amp; AI roles</text>
+  <path d="M84,510 L84,386 A136,94 0 0,1 356,386 L356,510 Z" fill="none" stroke="#D5CEBF" stroke-width="0.9"/>
+  <g clip-path="url(#arch-hero-m-light)">
+    <rect x="86" y="294" width="268" height="216" fill="url(#sky-hero-m-light)"/>
+    <circle cx="238" cy="390" r="52" fill="none" stroke="#1B448F" stroke-width="0.6" stroke-dasharray="2 4" opacity="0.4"/>
+    <circle cx="238" cy="390" r="36" fill="#C87D28" opacity="0.14"/>
+    <circle cx="238" cy="390" r="27" fill="#C87D28"/>
+    <g transform="translate(168,386) rotate(-14) scale(0.72)">
+      <path d="M-18,4 L-2,-6 L18,-2 L2,5 Z" fill="#FAF6EE"/>
+      <path d="M-2,-6 L-6,-17 L7,-3 Z" fill="#C87D28" opacity="0.88"/>
+    </g>
+    <g transform="translate(292,410) rotate(-10) scale(0.56)">
+      <path d="M-18,4 L-2,-6 L18,-2 L2,5 Z" fill="#FAF6EE"/>
+      <path d="M-2,-6 L-6,-17 L7,-3 Z" fill="#3E6CC4" opacity="0.88"/>
+    </g>
+    <path d="M80,452 C145,428 215,464 280,444 C320,432 345,448 362,440 L362,516 L80,516 Z" fill="#CBD8EF" opacity="0.82"/>
+    <path d="M80,468 C155,490 218,444 292,468 C328,480 346,462 362,468 L362,516 L80,516 Z" fill="#6D93D4"/>
+    <path d="M80,488 C150,472 212,500 290,482 C326,474 348,488 362,484 L362,516 L80,516 Z" fill="#1B448F"/>
+  </g>
+  <text x="220" y="529" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-style="italic" font-size="10.5" fill="#7C869A">fig. i — Edition IV  ·  Since December 2023</text>
 </svg>

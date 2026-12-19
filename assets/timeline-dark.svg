@@ -1,55 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="232" viewBox="0 0 1000 232" fill="none" role="img" aria-label="Chronological GitHub build timeline from Dec 2023 through Dec 2026.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="256" viewBox="0 0 1000 256" fill="none" role="img" aria-label="Chronological GitHub timeline from December 2023 through December 2026.">
   <defs>
+    <filter id="grain-riv-d-dark" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="g"/>
+      <feComponentTransfer in="g" result="a">
+        <feFuncA type="linear" slope="0.045"/>
+      </feComponentTransfer>
+    </filter>
+    <clipPath id="clip-riv-d-dark">
+      <rect x="0.5" y="0.5" width="999" height="255" rx="14"/>
+    </clipPath>
   </defs>
-  <rect x="0.5" y="0.5" width="999" height="231" rx="16" fill="#0A1120" stroke="#1E3050" stroke-width="1"/>
-  <text x="28" y="34" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#38D1F2">BUILD LOG</text>
-  <text x="972" y="34" text-anchor="end" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" letter-spacing="1" fill="#6780A3">CHRONOLOGICAL SHIPPING HISTORY (GITHUB REPO DATES)</text>
-  <line x1="28" y1="48" x2="972" y2="48" stroke="#1E3050" stroke-width="1"/>
-  <line x1="100" y1="88" x2="900" y2="88" stroke="#2F5491" stroke-width="2.5" stroke-linecap="round"/>
-  <line x1="100" y1="88" x2="900" y2="88" stroke="#2F7BFF" stroke-width="2" stroke-dasharray="6 4" opacity="0.75"/>
-  <circle cx="116.8" cy="88" r="11" fill="#0A1120" stroke="#2F7BFF" stroke-width="1.8" opacity="0.45"/>
-  <circle cx="116.8" cy="88" r="5.5" fill="#2F7BFF"/>
-  <text x="116.8" y="69" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="700" letter-spacing="0.8" fill="#2F7BFF">DEC 2023</text>
-  <rect x="28.0" y="112" width="177.6" height="96" rx="10" fill="#0F1A2E" stroke="#1E3050" stroke-width="1"/>
-  <rect x="42.0" y="112" width="32" height="2.8" rx="1.4" fill="#2F7BFF"/>
-  <text x="42.0" y="138" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#EEF4FF">Account Init</text>
-  <text x="42.0" y="160" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.2" fill="#9CB1D1">Joined GitHub</text>
-  <text x="42.0" y="177" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.2" fill="#9CB1D1">magardeyash</text>
-  <text x="42.0" y="196" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#6780A3">PHASE 01</text>
-  <circle cx="308.4" cy="88" r="11" fill="#0A1120" stroke="#2F7BFF" stroke-width="1.8" opacity="0.45"/>
-  <circle cx="308.4" cy="88" r="5.5" fill="#2F7BFF"/>
-  <text x="308.4" y="69" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="700" letter-spacing="0.8" fill="#2F7BFF">JAN–MAR 2026</text>
-  <rect x="219.6" y="112" width="177.6" height="96" rx="10" fill="#0F1A2E" stroke="#1E3050" stroke-width="1"/>
-  <rect x="233.6" y="112" width="32" height="2.8" rx="1.4" fill="#2F7BFF"/>
-  <text x="233.6" y="138" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#EEF4FF">Core &amp; Internals</text>
-  <text x="233.6" y="160" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.2" fill="#9CB1D1">contesthub · booksafe</text>
-  <text x="233.6" y="177" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.2" fill="#9CB1D1">lsm_engine (C++17)</text>
-  <text x="233.6" y="196" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#6780A3">PHASE 02</text>
-  <circle cx="500.0" cy="88" r="11" fill="#0A1120" stroke="#2F7BFF" stroke-width="1.8" opacity="0.45"/>
-  <circle cx="500.0" cy="88" r="5.5" fill="#2F7BFF"/>
-  <text x="500.0" y="69" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="700" letter-spacing="0.8" fill="#2F7BFF">APR–JUL 2026</text>
-  <rect x="411.2" y="112" width="177.6" height="96" rx="10" fill="#0F1A2E" stroke="#1E3050" stroke-width="1"/>
-  <rect x="425.2" y="112" width="32" height="2.8" rx="1.4" fill="#2F7BFF"/>
-  <text x="425.2" y="138" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#EEF4FF">Offline &amp; Tools</text>
-  <text x="425.2" y="160" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.2" fill="#9CB1D1">VentureLens · devnotes</text>
-  <text x="425.2" y="177" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.2" fill="#9CB1D1">offlineupi · Loom</text>
-  <text x="425.2" y="196" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#6780A3">PHASE 03</text>
-  <circle cx="691.6" cy="88" r="11" fill="#0A1120" stroke="#2F7BFF" stroke-width="1.8" opacity="0.45"/>
-  <circle cx="691.6" cy="88" r="5.5" fill="#2F7BFF"/>
-  <text x="691.6" y="69" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="700" letter-spacing="0.8" fill="#2F7BFF">SEP–OCT 2026</text>
-  <rect x="602.8" y="112" width="177.6" height="96" rx="10" fill="#0F1A2E" stroke="#1E3050" stroke-width="1"/>
-  <rect x="616.8" y="112" width="32" height="2.8" rx="1.4" fill="#2F7BFF"/>
-  <text x="616.8" y="138" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#EEF4FF">Distributed &amp; AI</text>
-  <text x="616.8" y="160" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.2" fill="#9CB1D1">IncidentOps · WorkQueue</text>
-  <text x="616.8" y="177" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.2" fill="#9CB1D1">RescueLink · Triage Agent</text>
-  <text x="616.8" y="196" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#6780A3">PHASE 04</text>
-  <circle cx="883.2" cy="88" r="11" fill="#0A1120" stroke="#38D1F2" stroke-width="1.8" opacity="0.45"/>
-  <circle cx="883.2" cy="88" r="5.5" fill="#38D1F2"/>
-  <text x="883.2" y="69" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="700" letter-spacing="0.8" fill="#38D1F2">NOV–DEC 2026</text>
-  <rect x="794.4" y="112" width="177.6" height="96" rx="10" fill="#0F1A2E" stroke="#2F5491" stroke-width="1"/>
-  <rect x="808.4" y="112" width="32" height="2.8" rx="1.4" fill="#38D1F2"/>
-  <text x="808.4" y="138" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#EEF4FF">Agentic Sprint</text>
-  <text x="808.4" y="160" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.2" fill="#9CB1D1">FinSight-AI · Resume-JD</text>
-  <text x="808.4" y="177" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.2" fill="#9CB1D1">PulseTrace · EduNexus · TDD</text>
-  <text x="808.4" y="196" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#6780A3">PHASE 05</text>
+  <rect x="0.5" y="0.5" width="999" height="255" rx="14" fill="#121726" stroke="#2D3652" stroke-width="1"/>
+  <rect x="1" y="1" width="998" height="254" rx="13" filter="url(#grain-riv-d-dark)" opacity="0.9"/>
+
+  <text x="44" y="38" font-family="Gill Sans MT, Optima, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2.4" fill="#E6A84E">IV.  HOW 2026 UNFOLDED</text>
+  <text x="956" y="38" text-anchor="end" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-style="italic" font-size="12" fill="#7A8299">real repository dates from GitHub</text>
+  <line x1="44" y1="49" x2="956" y2="49" stroke="#2D3652" stroke-width="0.9"/>
+  <path d="M47,46.2 L49.8,49 L47,51.8 L44.2,49 Z" fill="#E6A84E"/>
+
+  <path d="M70,126 C180,92 260,158 370,122 C475,88 560,156 665,120 C760,88 855,146 930,118" fill="none" stroke="#1B294A" stroke-width="11" stroke-linecap="round"/>
+  <path d="M70,126 C180,92 260,158 370,122 C475,88 560,156 665,120 C760,88 855,146 930,118" fill="none" stroke="#7FA8F5" stroke-width="1.8" stroke-linecap="round" opacity="0.88"/>
+  <circle cx="118" cy="114" r="8" fill="#121726" stroke="#7FA8F5" stroke-width="1.6"/>
+  <circle cx="118" cy="114" r="3.4" fill="#7FA8F5"/>
+  <text x="118" y="96" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-style="italic" font-size="11.5" fill="#7FA8F5">Dec 2023</text>
+  <text x="118" y="176" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-size="16" font-weight="700" fill="#F2ECE1">First commit</text>
+  <text x="118" y="198" text-anchor="middle" font-family="Gill Sans MT, Optima, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#B3B8C8">Joined GitHub</text>
+  <text x="118" y="216" text-anchor="middle" font-family="Gill Sans MT, Optima, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#7A8299">magardeyash</text>
+  <circle cx="308" cy="134" r="8" fill="#121726" stroke="#7FA8F5" stroke-width="1.6"/>
+  <circle cx="308" cy="134" r="3.4" fill="#7FA8F5"/>
+  <text x="308" y="116" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-style="italic" font-size="11.5" fill="#7FA8F5">Jan – Mar ’26</text>
+  <text x="308" y="176" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-size="16" font-weight="700" fill="#F2ECE1">Foundations</text>
+  <text x="308" y="198" text-anchor="middle" font-family="Gill Sans MT, Optima, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#B3B8C8">contesthub · booksafe</text>
+  <text x="308" y="216" text-anchor="middle" font-family="Gill Sans MT, Optima, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#7A8299">lsm_engine</text>
+  <circle cx="498" cy="114" r="8" fill="#121726" stroke="#7FA8F5" stroke-width="1.6"/>
+  <circle cx="498" cy="114" r="3.4" fill="#7FA8F5"/>
+  <text x="498" y="96" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-style="italic" font-size="11.5" fill="#7FA8F5">Apr – Jul ’26</text>
+  <text x="498" y="176" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-size="16" font-weight="700" fill="#F2ECE1">Offline craft</text>
+  <text x="498" y="198" text-anchor="middle" font-family="Gill Sans MT, Optima, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#B3B8C8">VentureLens · devnotes</text>
+  <text x="498" y="216" text-anchor="middle" font-family="Gill Sans MT, Optima, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#7A8299">offlineupi · Loom</text>
+  <circle cx="688" cy="118" r="8" fill="#121726" stroke="#7FA8F5" stroke-width="1.6"/>
+  <circle cx="688" cy="118" r="3.4" fill="#7FA8F5"/>
+  <text x="688" y="100" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-style="italic" font-size="11.5" fill="#7FA8F5">Sep – Oct ’26</text>
+  <text x="688" y="176" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-size="16" font-weight="700" fill="#F2ECE1">Distributed &amp; AI</text>
+  <text x="688" y="198" text-anchor="middle" font-family="Gill Sans MT, Optima, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#B3B8C8">IncidentOps · WorkQueue</text>
+  <text x="688" y="216" text-anchor="middle" font-family="Gill Sans MT, Optima, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#7A8299">RescueLink · Triage Agent</text>
+  <circle cx="878" cy="124" r="8" fill="#121726" stroke="#E6A84E" stroke-width="1.6"/>
+  <circle cx="878" cy="124" r="3.4" fill="#E6A84E"/>
+  <text x="878" y="106" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-style="italic" font-size="11.5" fill="#E6A84E">Nov – Dec ’26</text>
+  <text x="878" y="176" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-size="16" font-weight="700" fill="#F2ECE1">Agentic sprint</text>
+  <text x="878" y="198" text-anchor="middle" font-family="Gill Sans MT, Optima, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#B3B8C8">FinSight-AI · PulseTrace</text>
+  <text x="878" y="216" text-anchor="middle" font-family="Gill Sans MT, Optima, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#7A8299">EduNexus · Resume-JD · TDD</text>
 </svg>

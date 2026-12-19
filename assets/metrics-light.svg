@@ -1,25 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="128" viewBox="0 0 1000 128" fill="none" role="img" aria-label="GitHub Metrics: 19 owned repos, 9 live deploys, 593 contributions in the last year, 9 day longest streak.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="146" viewBox="0 0 1000 146" fill="none" role="img" aria-label="19 owned repositories, 9 live deployments, 593 contributions, 9 day longest streak. Peak day 158.">
   <defs>
+    <filter id="grain-met-d-light" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="g"/>
+      <feComponentTransfer in="g" result="a">
+        <feFuncA type="linear" slope="0.032"/>
+      </feComponentTransfer>
+    </filter>
+    <clipPath id="clip-met-d-light">
+      <rect x="0.5" y="0.5" width="999" height="145" rx="14"/>
+    </clipPath>
   </defs>
-  <rect x="0.5" y="0.5" width="999" height="127" rx="16" fill="#F5F8FE" stroke="#D2DFEF" stroke-width="1"/>
-  <rect x="24.0" y="18" width="226.0" height="92" rx="11" fill="#FFFFFF" stroke="#D2DFEF" stroke-width="1"/>
-  <rect x="42.0" y="18" width="44" height="3" rx="1.5" fill="#1546C7"/>
-  <text x="42.0" y="44" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="1.1" fill="#687C9C">OWNED REPOS</text>
-  <text x="42.0" y="80" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#0B1528">19</text>
-  <text x="42.0" y="99" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#425573">+ 3 OSS forks · 22 public</text>
-  <rect x="266.0" y="18" width="226.0" height="92" rx="11" fill="#FFFFFF" stroke="#D2DFEF" stroke-width="1"/>
-  <rect x="284.0" y="18" width="44" height="3" rx="1.5" fill="#027DA8"/>
-  <text x="284.0" y="44" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="1.1" fill="#687C9C">LIVE DEPLOYS</text>
-  <text x="284.0" y="80" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#0B1528">9</text>
-  <text x="284.0" y="99" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#425573">Verified Vercel deployments</text>
-  <rect x="508.0" y="18" width="226.0" height="92" rx="11" fill="#FFFFFF" stroke="#D2DFEF" stroke-width="1"/>
-  <rect x="526.0" y="18" width="44" height="3" rx="1.5" fill="#1546C7"/>
-  <text x="526.0" y="44" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="1.1" fill="#687C9C">CONTRIBUTIONS</text>
-  <text x="526.0" y="80" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#0B1528">593</text>
-  <text x="526.0" y="99" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#425573">Last 12 mo · 94 active days</text>
-  <rect x="750.0" y="18" width="226.0" height="92" rx="11" fill="#FFFFFF" stroke="#D2DFEF" stroke-width="1"/>
-  <rect x="768.0" y="18" width="44" height="3" rx="1.5" fill="#027DA8"/>
-  <text x="768.0" y="44" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="1.1" fill="#687C9C">LONGEST STREAK</text>
-  <text x="768.0" y="80" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#0B1528">9d</text>
-  <text x="768.0" y="99" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#425573">Jul 20–28, 2026 · peak 158/d</text>
+  <rect x="0.5" y="0.5" width="999" height="145" rx="14" fill="#FAF7F0" stroke="#D5CEBF" stroke-width="1"/>
+  <rect x="1" y="1" width="998" height="144" rx="13" filter="url(#grain-met-d-light)" opacity="0.9"/>
+
+  <text x="158.0" y="70" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-size="52" font-weight="400" letter-spacing="-1" fill="#1B448F">19</text>
+  <text x="158.0" y="98" text-anchor="middle" font-family="Gill Sans MT, Optima, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.1" fill="#162033">OWNED REPOSITORIES</text>
+  <text x="158.0" y="118" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-style="italic" font-size="12" fill="#7C869A">plus 3 open-source forks</text>
+  <line x1="272.0" y1="30" x2="272.0" y2="118" stroke="#D5CEBF" stroke-width="0.9"/>
+  <path d="M272.0,71.6 L274.4,74 L272.0,76.4 L269.6,74 Z" fill="#C87D28"/>
+
+  <text x="386.0" y="70" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-size="52" font-weight="400" letter-spacing="-1" fill="#162033">9</text>
+  <text x="386.0" y="98" text-anchor="middle" font-family="Gill Sans MT, Optima, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.1" fill="#162033">LIVE DEPLOYMENTS</text>
+  <text x="386.0" y="118" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-style="italic" font-size="12" fill="#7C869A">shipped &amp; reachable on Vercel</text>
+  <line x1="500.0" y1="30" x2="500.0" y2="118" stroke="#D5CEBF" stroke-width="0.9"/>
+  <path d="M500.0,71.6 L502.4,74 L500.0,76.4 L497.6,74 Z" fill="#C87D28"/>
+
+  <text x="614.0" y="70" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-size="52" font-weight="400" letter-spacing="-1" fill="#1B448F">593</text>
+  <text x="614.0" y="98" text-anchor="middle" font-family="Gill Sans MT, Optima, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.1" fill="#162033">CONTRIBUTIONS</text>
+  <text x="614.0" y="118" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-style="italic" font-size="12" fill="#7C869A">across 94 active days</text>
+  <line x1="728.0" y1="30" x2="728.0" y2="118" stroke="#D5CEBF" stroke-width="0.9"/>
+  <path d="M728.0,71.6 L730.4,74 L728.0,76.4 L725.6,74 Z" fill="#C87D28"/>
+
+  <text x="842.0" y="70" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-size="52" font-weight="400" letter-spacing="-1" fill="#C87D28">9</text>
+  <text x="842.0" y="98" text-anchor="middle" font-family="Gill Sans MT, Optima, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.1" fill="#162033">DAY LONGEST STREAK</text>
+  <text x="842.0" y="118" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, Times New Roman, serif" font-style="italic" font-size="12" fill="#7C869A">Jul 20–28, 2026</text>
 </svg>

@@ -3,13 +3,12 @@
   <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(min-width: 700px)" srcset="./assets/hero-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-m-dark.svg" />
-  <img src="./assets/hero-m-light.svg" width="100%" alt="Yash Magarde — Backend Systems &amp; AI Engineer. Java 21, Spring Boot, TypeScript, Next.js, C++17, and Python. Animated systems topology diagram." />
+  <img src="./assets/hero-m-light.svg" width="100%" alt="Yash Magarde — Backend engineer and curious builder of unusual things. Ultramarine Almanac edition with layered ocean waves, sun, and paper birds." />
 </picture>
 </p>
 
 <p align="center">
-  Backend-focused engineer building reliable distributed infrastructure, low-level storage engines, and autonomous AI workflows.<br />
-  Shipping across <b>Java / Spring Boot</b>, <b>TypeScript / Next.js</b>, <b>Python / FastAPI</b>, and <b>C++17</b>.
+  <em>Loves to try different and unique stuff — from LevelDB-style storage engines in C++ to autonomous AI agents that refuse to guess.</em>
 </p>
 
 <p align="center">
@@ -26,7 +25,7 @@
   <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
   <source media="(min-width: 700px)" srcset="./assets/telemetry-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-m-dark.svg" />
-  <img src="./assets/telemetry-m-light.svg" width="100%" alt="Live contribution telemetry heatmap and streak monitor generated daily via GitHub Actions and the GraphQL API." />
+  <img src="./assets/telemetry-m-light.svg" width="100%" alt="The Year in Ink: risograph dot-field contribution garden and 2026 monthly rhythm curve updated daily via GitHub Actions." />
 </picture>
 </p>
 
@@ -76,7 +75,7 @@
   <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/quote-dark.svg" />
   <source media="(min-width: 700px)" srcset="./assets/quote-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-m-dark.svg" />
-  <img src="./assets/quote-m-light.svg" width="100%" alt="Operating principle: Build the system like the network will drop, the logs will lie, and the traffic will spike at 3 AM. Connect with Yash Magarde on LinkedIn." />
+  <img src="./assets/quote-m-light.svg" width="100%" alt="Build the system like the network will drop, the logs will lie, and someone still has to read your code at 3 AM. Say hello to Yash Magarde on LinkedIn." />
 </picture>
 </a>
 </p>
