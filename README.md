@@ -1,90 +1,39 @@
-<p align="center">
-<picture>
-  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(min-width: 700px)" srcset="./assets/hero-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-m-dark.svg" />
-  <img src="./assets/hero-m-light.svg" width="100%" alt="Yash Magarde — Backend engineer and curious builder of unusual things. Ultramarine Almanac edition with layered ocean waves, sun, and paper birds." />
-</picture>
-</p>
+# Yash Magarde
 
-<p align="center">
-  <em>Loves to try different and unique stuff — from LevelDB-style storage engines in C++ to autonomous AI agents that refuse to guess.</em>
-</p>
+**Backend & AI Engineer** — Java, Spring Boot, TypeScript, Python, C++
 
-<p align="center">
-<picture>
-  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
-  <source media="(min-width: 700px)" srcset="./assets/metrics-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-m-dark.svg" />
-  <img src="./assets/metrics-m-light.svg" width="100%" alt="GitHub metrics: 19 owned repositories plus 3 open-source forks, 9 live deployments, 593 contributions in the last 12 months across 94 active days, and a 9-day longest streak peaking at 158 contributions in a day." />
-</picture>
-</p>
+[LinkedIn](https://www.linkedin.com/in/yash-magarde/) · [Email](mailto:yashmagarde19@gmail.com) · [LeetCode](https://leetcode.com/u/Yashmagarde/) · [CodeChef](https://www.codechef.com/users/yash_magarde) · [Repositories](https://github.com/magardeyash?tab=repositories)
 
-<p align="center">
-<picture>
-  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
-  <source media="(min-width: 700px)" srcset="./assets/telemetry-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-m-dark.svg" />
-  <img src="./assets/telemetry-m-light.svg" width="100%" alt="The Year in Ink: risograph dot-field contribution garden and 2026 monthly rhythm curve updated daily via GitHub Actions." />
-</picture>
-</p>
+---
 
-<p align="center">
-<picture>
-  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg" />
-  <source media="(min-width: 700px)" srcset="./assets/projects-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-m-dark.svg" />
-  <img src="./assets/projects-m-light.svg" width="100%" alt="Featured architecture showcase: Incident-Triage-Agent, FinSight-AI, PulseTrace, lsm_engine, WorkQueue, and offlineupi." />
-</picture>
-</p>
+I like building practical systems from the ground up — distributed backends, storage engines, offline-first tools, and AI agents grounded in real evidence.
 
-<p align="center">
-  <a href="https://github.com/magardeyash/Incident-Triage-Agent"><b>Incident-Triage-Agent</b></a> (<a href="https://incident-triage-agent-mocha.vercel.app">live</a>) ·
-  <a href="https://github.com/magardeyash/FinSight-AI"><b>FinSight-AI</b></a> (<a href="https://fin-sight-ai-teal.vercel.app">live</a>) ·
-  <a href="https://github.com/magardeyash/PulseTrace"><b>PulseTrace</b></a> (<a href="https://pulsetrace-mu.vercel.app">live</a>) ·
-  <a href="https://github.com/magardeyash/lsm_engine"><b>lsm_engine</b></a> ·
-  <a href="https://github.com/magardeyash/WorkQueue"><b>WorkQueue</b></a> ·
-  <a href="https://github.com/magardeyash/offlineupi"><b>offlineupi</b></a>
-</p>
+### Selected Projects
 
-<p align="center">
-  <sub>Also building: <a href="https://github.com/magardeyash/EduNexus">EduNexus</a> · <a href="https://github.com/magardeyash/Resume-JD-Matcher">Resume-JD-Matcher</a> · <a href="https://github.com/magardeyash/TDD-Kata">TDD-Kata</a> · <a href="https://github.com/magardeyash/RescueLink">RescueLink</a> · <a href="https://github.com/magardeyash/IncidentOps">IncidentOps</a> · <a href="https://github.com/magardeyash/contesthub">contesthub</a></sub>
-</p>
+| Project | Stack | What it does | Links |
+| --- | --- | --- | --- |
+| **Incident-Triage-Agent** | Java 21, Spring Boot, Spring AI, pgvector, Gemini | Autonomous on-call copilot that gathers logs, metrics, and runbooks with verified evidence citations. | [Repo](https://github.com/magardeyash/Incident-Triage-Agent) · [Live](https://incident-triage-agent-mocha.vercel.app) |
+| **FinSight-AI** | Python, FastAPI, LangGraph, Celery, Redis, MongoDB | Agentic invoice processing with distributed locks and human-in-the-loop checkpoints. | [Repo](https://github.com/magardeyash/FinSight-AI) · [Live](https://fin-sight-ai-teal.vercel.app) |
+| **PulseTrace** | Next.js 16, TypeScript, Prisma, Redis, Gemini | Real-time error tracking and observability platform with SSE streams and root-cause analysis. | [Repo](https://github.com/magardeyash/PulseTrace) · [Live](https://pulsetrace-mu.vercel.app) |
+| **lsm_engine** | C++17, CMake | LevelDB-style LSM-tree key-value store with SkipList MemTable, WAL, and SSTable compaction. | [Repo](https://github.com/magardeyash/lsm_engine) |
+| **WorkQueue** | Java, Spring Boot, Redis, Docker | Distributed background job processing with decoupled producer and worker microservices. | [Repo](https://github.com/magardeyash/WorkQueue) |
+| **offlineupi** | Java 21, Spring Boot, TypeScript, RSA | Offline mesh payment simulator using store-and-forward gossip and bridge-node settlement. | [Repo](https://github.com/magardeyash/offlineupi) |
 
-<p align="center">
-<picture>
-  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <source media="(min-width: 700px)" srcset="./assets/stack-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-m-dark.svg" />
-  <img src="./assets/stack-m-light.svg" width="100%" alt="Language distribution across owned repositories, verified tech stack, LeetCode 1800+, CodeChef 3-star, and open-source forks." />
-</picture>
-</p>
+Also built: [EduNexus](https://github.com/magardeyash/EduNexus) · [Resume-JD-Matcher](https://github.com/magardeyash/Resume-JD-Matcher) · [TDD-Kata](https://github.com/magardeyash/TDD-Kata) · [RescueLink](https://github.com/magardeyash/RescueLink) · [IncidentOps](https://github.com/magardeyash/IncidentOps) · [contesthub](https://github.com/magardeyash/contesthub)
 
-<p align="center">
-<picture>
-  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg" />
-  <source media="(min-width: 700px)" srcset="./assets/timeline-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-m-dark.svg" />
-  <img src="./assets/timeline-m-light.svg" width="100%" alt="Chronological GitHub build timeline from joining in December 2023 through the November–December 2026 agentic sprint." />
-</picture>
-</p>
+### Tech Stack
 
-<p align="center">
-<a href="https://www.linkedin.com/in/yash-magarde/">
-<picture>
-  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/quote-dark.svg" />
-  <source media="(min-width: 700px)" srcset="./assets/quote-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-m-dark.svg" />
-  <img src="./assets/quote-m-light.svg" width="100%" alt="Build the system like the network will drop, the logs will lie, and someone still has to read your code at 3 AM. Say hello to Yash Magarde on LinkedIn." />
-</picture>
-</a>
-</p>
+- **Languages:** Java 21, TypeScript, Python, C++17, JavaScript
+- **Backend & Web:** Spring Boot 3, FastAPI, Next.js 16, React 19, Docker
+- **AI & Retrieval:** Spring AI, LangGraph, Gemini, Groq, pgvector
+- **Data & Messaging:** PostgreSQL, Redis, MongoDB, MySQL, Prisma, Celery
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/yash-magarde/"><b>LinkedIn</b></a> ·
-  <a href="https://github.com/magardeyash/Incident-Triage-Agent"><b>Incident-Triage-Agent</b></a> ·
-  <a href="mailto:yashmagarde19@gmail.com"><b>Email</b></a> ·
-  <a href="https://leetcode.com/u/Yashmagarde/"><b>LeetCode</b></a> ·
-  <a href="https://www.codechef.com/users/yash_magarde"><b>CodeChef</b></a> ·
-  <a href="https://github.com/magardeyash?tab=repositories"><b>All Repositories</b></a>
-</p>
+### Problem Solving & Open Source
+
+- **LeetCode:** 1800+ rating ([yashmagarde](https://leetcode.com/u/Yashmagarde/))
+- **CodeChef:** 3★ ([yash_magarde](https://www.codechef.com/users/yash_magarde))
+- **Open-source forks:** [strimzi-kafka-operator](https://github.com/magardeyash/strimzi-kafka-operator), [plugin-debezium](https://github.com/magardeyash/plugin-debezium), [kestra](https://github.com/magardeyash/kestra)
+
+---
+
+Open to backend, distributed systems, and AI engineering roles — feel free to reach out on [LinkedIn](https://www.linkedin.com/in/yash-magarde/) or via [email](mailto:yashmagarde19@gmail.com).
