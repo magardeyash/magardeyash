@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="412" viewBox="0 0 440 412" fill="none" role="img" aria-label="Chronological GitHub build timeline from Dec 2023 through Dec 2026.">
+  <defs>
+  </defs>
+  <rect x="0.5" y="0.5" width="439" height="411" rx="16" fill="#0A1120" stroke="#1E3050" stroke-width="1"/>
+  <text x="18" y="30" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#38D1F2">BUILD LOG</text>
+  <line x1="18" y1="42" x2="422" y2="42" stroke="#1E3050" stroke-width="1"/>
+  <line x1="34" y1="74" x2="34" y2="366" stroke="#2F5491" stroke-width="2"/>
+  <circle cx="34" cy="82" r="5.5" fill="#2F7BFF"/>
+  <rect x="52" y="56" width="370" height="56" rx="9" fill="#0F1A2E" stroke="#1E3050" stroke-width="1"/>
+  <text x="66" y="75" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.2" font-weight="700" fill="#2F7BFF">DEC 2023</text>
+  <text x="172" y="75" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#EEF4FF">Account Init</text>
+  <text x="66" y="95" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.6" fill="#9CB1D1">Joined GitHub  ·  magardeyash</text>
+  <circle cx="34" cy="150" r="5.5" fill="#2F7BFF"/>
+  <rect x="52" y="124" width="370" height="56" rx="9" fill="#0F1A2E" stroke="#1E3050" stroke-width="1"/>
+  <text x="66" y="143" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.2" font-weight="700" fill="#2F7BFF">JAN–MAR 2026</text>
+  <text x="172" y="143" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#EEF4FF">Core &amp; Internals</text>
+  <text x="66" y="163" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.6" fill="#9CB1D1">contesthub · booksafe  ·  lsm_engine (C++17)</text>
+  <circle cx="34" cy="218" r="5.5" fill="#2F7BFF"/>
+  <rect x="52" y="192" width="370" height="56" rx="9" fill="#0F1A2E" stroke="#1E3050" stroke-width="1"/>
+  <text x="66" y="211" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.2" font-weight="700" fill="#2F7BFF">APR–JUL 2026</text>
+  <text x="172" y="211" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#EEF4FF">Offline &amp; Tools</text>
+  <text x="66" y="231" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.6" fill="#9CB1D1">VentureLens · devnotes  ·  offlineupi · Loom</text>
+  <circle cx="34" cy="286" r="5.5" fill="#2F7BFF"/>
+  <rect x="52" y="260" width="370" height="56" rx="9" fill="#0F1A2E" stroke="#1E3050" stroke-width="1"/>
+  <text x="66" y="279" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.2" font-weight="700" fill="#2F7BFF">SEP–OCT 2026</text>
+  <text x="172" y="279" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#EEF4FF">Distributed &amp; AI</text>
+  <text x="66" y="299" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.6" fill="#9CB1D1">IncidentOps · WorkQueue  ·  RescueLink · Triage Agent</text>
+  <circle cx="34" cy="354" r="5.5" fill="#38D1F2"/>
+  <rect x="52" y="328" width="370" height="56" rx="9" fill="#0F1A2E" stroke="#2F5491" stroke-width="1"/>
+  <text x="66" y="347" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.2" font-weight="700" fill="#38D1F2">NOV–DEC 2026</text>
+  <text x="172" y="347" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#EEF4FF">Agentic Sprint</text>
+  <text x="66" y="367" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.6" fill="#9CB1D1">FinSight-AI · Resume-JD  ·  PulseTrace · EduNexus · TDD</text>
+</svg>

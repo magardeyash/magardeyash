@@ -1,0 +1,454 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="316" viewBox="0 0 1000 316" fill="none" role="img" aria-label="Contribution Telemetry: 593 contributions in the last year, current streak 0 days, longest streak 9 days, peak day 158 on 2026-12-12.">
+  <defs>
+  </defs>
+  <rect x="0.5" y="0.5" width="999" height="315" rx="16" fill="#F5F8FE" stroke="#D2DFEF" stroke-width="1"/>
+  <text x="28" y="34" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#027DA8">CONTRIBUTION TELEMETRY</text>
+  <text x="226" y="34" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" letter-spacing="1" fill="#687C9C">//  DEC 14, 2025 – DEC 19, 2026</text>
+  <text x="836" y="33" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" fill="#687C9C">Less</text>
+  <rect x="866" y="24" width="10" height="10" rx="2" fill="#E3EBF6"/>
+  <rect x="879" y="24" width="10" height="10" rx="2" fill="#B6D0FF"/>
+  <rect x="892" y="24" width="10" height="10" rx="2" fill="#689DFF"/>
+  <rect x="905" y="24" width="10" height="10" rx="2" fill="#1D58E8"/>
+  <rect x="918" y="24" width="10" height="10" rx="2" fill="#0A3096"/>
+  <text x="936" y="33" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" fill="#687C9C">More</text>
+  <line x1="28" y1="48" x2="972" y2="48" stroke="#D2DFEF" stroke-width="1"/>
+  <rect x="28" y="64" width="678" height="224" rx="12" fill="#FFFFFF" stroke="#D2DFEF" stroke-width="1"/>
+  <text x="64.0" y="88" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" fill="#687C9C">Dec</text>
+  <rect x="64.0" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="64.0" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="64.0" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="64.0" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="64.0" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="64.0" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="64.0" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="75.7" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="75.7" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="75.7" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="75.7" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="75.7" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="75.7" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="75.7" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="87.4" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="87.4" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="87.4" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="87.4" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="87.4" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="87.4" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="87.4" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <text x="99.1" y="88" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" fill="#687C9C">Jan</text>
+  <rect x="99.1" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="99.1" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="99.1" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="99.1" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="99.1" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="99.1" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="99.1" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="110.8" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="110.8" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="110.8" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="110.8" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="110.8" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="110.8" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="110.8" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="122.5" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="122.5" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="122.5" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="122.5" y="133.1" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="122.5" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="122.5" y="156.5" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="122.5" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="134.2" y="98.0" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="134.2" y="109.7" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="134.2" y="121.4" width="9.5" height="9.5" rx="2" fill="#0A3096"/>
+  <rect x="134.2" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="134.2" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="134.2" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="134.2" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <text x="145.9" y="88" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" fill="#687C9C">Feb</text>
+  <rect x="145.9" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="145.9" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="145.9" y="121.4" width="9.5" height="9.5" rx="2" fill="#689DFF"/>
+  <rect x="145.9" y="133.1" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="145.9" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="145.9" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="145.9" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="157.6" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="157.6" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="157.6" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="157.6" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="157.6" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="157.6" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="157.6" y="168.2" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="169.3" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="169.3" y="109.7" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="169.3" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="169.3" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="169.3" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="169.3" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="169.3" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="181.0" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="181.0" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="181.0" y="121.4" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="181.0" y="133.1" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="181.0" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="181.0" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="181.0" y="168.2" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <text x="192.7" y="88" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" fill="#687C9C">Mar</text>
+  <rect x="192.7" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="192.7" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="192.7" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="192.7" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="192.7" y="144.8" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="192.7" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="192.7" y="168.2" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="204.4" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="204.4" y="109.7" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="204.4" y="121.4" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="204.4" y="133.1" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="204.4" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="204.4" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="204.4" y="168.2" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="216.1" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="216.1" y="109.7" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="216.1" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="216.1" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="216.1" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="216.1" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="216.1" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="227.8" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="227.8" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="227.8" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="227.8" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="227.8" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="227.8" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="227.8" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="239.5" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="239.5" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="239.5" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="239.5" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="239.5" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="239.5" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="239.5" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <text x="251.2" y="88" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" fill="#687C9C">Apr</text>
+  <rect x="251.2" y="98.0" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="251.2" y="109.7" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="251.2" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="251.2" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="251.2" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="251.2" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="251.2" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="262.9" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="262.9" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="262.9" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="262.9" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="262.9" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="262.9" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="262.9" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="274.6" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="274.6" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="274.6" y="121.4" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="274.6" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="274.6" y="144.8" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="274.6" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="274.6" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="286.3" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="286.3" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="286.3" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="286.3" y="133.1" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="286.3" y="144.8" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="286.3" y="156.5" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="286.3" y="168.2" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <text x="298.0" y="88" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" fill="#687C9C">May</text>
+  <rect x="298.0" y="98.0" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="298.0" y="109.7" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="298.0" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="298.0" y="133.1" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="298.0" y="144.8" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="298.0" y="156.5" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="298.0" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="309.7" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="309.7" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="309.7" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="309.7" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="309.7" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="309.7" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="309.7" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="321.4" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="321.4" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="321.4" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="321.4" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="321.4" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="321.4" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="321.4" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="333.1" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="333.1" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="333.1" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="333.1" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="333.1" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="333.1" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="333.1" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="344.8" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="344.8" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="344.8" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="344.8" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="344.8" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="344.8" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="344.8" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <text x="356.5" y="88" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" fill="#687C9C">Jun</text>
+  <rect x="356.5" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="356.5" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="356.5" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="356.5" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="356.5" y="144.8" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="356.5" y="156.5" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="356.5" y="168.2" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="368.2" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="368.2" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="368.2" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="368.2" y="133.1" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="368.2" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="368.2" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="368.2" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="379.9" y="98.0" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="379.9" y="109.7" width="9.5" height="9.5" rx="2" fill="#689DFF"/>
+  <rect x="379.9" y="121.4" width="9.5" height="9.5" rx="2" fill="#689DFF"/>
+  <rect x="379.9" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="379.9" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="379.9" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="379.9" y="168.2" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="391.6" y="98.0" width="9.5" height="9.5" rx="2" fill="#1D58E8"/>
+  <rect x="391.6" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="391.6" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="391.6" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="391.6" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="391.6" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="391.6" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <text x="403.3" y="88" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" fill="#687C9C">Jul</text>
+  <rect x="403.3" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="403.3" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="403.3" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="403.3" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="403.3" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="403.3" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="403.3" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="415.0" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="415.0" y="109.7" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="415.0" y="121.4" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="415.0" y="133.1" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="415.0" y="144.8" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="415.0" y="156.5" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="415.0" y="168.2" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="426.7" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="426.7" y="109.7" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="426.7" y="121.4" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="426.7" y="133.1" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="426.7" y="144.8" width="9.5" height="9.5" rx="2" fill="#689DFF"/>
+  <rect x="426.7" y="156.5" width="9.5" height="9.5" rx="2" fill="#689DFF"/>
+  <rect x="426.7" y="168.2" width="9.5" height="9.5" rx="2" fill="#689DFF"/>
+  <rect x="438.4" y="98.0" width="9.5" height="9.5" rx="2" fill="#689DFF"/>
+  <rect x="438.4" y="109.7" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="438.4" y="121.4" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="438.4" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="438.4" y="144.8" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="438.4" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="438.4" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <text x="450.1" y="88" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" fill="#687C9C">Aug</text>
+  <rect x="450.1" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="450.1" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="450.1" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="450.1" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="450.1" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="450.1" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="450.1" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="461.8" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="461.8" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="461.8" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="461.8" y="133.1" width="9.5" height="9.5" rx="2" fill="#689DFF"/>
+  <rect x="461.8" y="144.8" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="461.8" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="461.8" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="473.5" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="473.5" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="473.5" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="473.5" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="473.5" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="473.5" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="473.5" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="485.2" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="485.2" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="485.2" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="485.2" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="485.2" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="485.2" y="156.5" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="485.2" y="168.2" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="496.9" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="496.9" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="496.9" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="496.9" y="133.1" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="496.9" y="144.8" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="496.9" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="496.9" y="168.2" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <text x="508.6" y="88" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" fill="#687C9C">Sep</text>
+  <rect x="508.6" y="98.0" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="508.6" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="508.6" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="508.6" y="133.1" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="508.6" y="144.8" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="508.6" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="508.6" y="168.2" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="520.3" y="98.0" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="520.3" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="520.3" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="520.3" y="133.1" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="520.3" y="144.8" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="520.3" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="520.3" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="532.0" y="98.0" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="532.0" y="109.7" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="532.0" y="121.4" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="532.0" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="532.0" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="532.0" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="532.0" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="543.7" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="543.7" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="543.7" y="121.4" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="543.7" y="133.1" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="543.7" y="144.8" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="543.7" y="156.5" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="543.7" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <text x="555.4" y="88" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" fill="#687C9C">Oct</text>
+  <rect x="555.4" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="555.4" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="555.4" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="555.4" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="555.4" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="555.4" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="555.4" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="567.1" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="567.1" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="567.1" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="567.1" y="133.1" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="567.1" y="144.8" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="567.1" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="567.1" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="578.8" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="578.8" y="109.7" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="578.8" y="121.4" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="578.8" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="578.8" y="144.8" width="9.5" height="9.5" rx="2" fill="#1D58E8"/>
+  <rect x="578.8" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="578.8" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="590.5" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="590.5" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="590.5" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="590.5" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="590.5" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="590.5" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="590.5" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <text x="602.2" y="88" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" fill="#687C9C">Nov</text>
+  <rect x="602.2" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="602.2" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="602.2" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="602.2" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="602.2" y="144.8" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="602.2" y="156.5" width="9.5" height="9.5" rx="2" fill="#689DFF"/>
+  <rect x="602.2" y="168.2" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="613.9" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="613.9" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="613.9" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="613.9" y="133.1" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="613.9" y="144.8" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="613.9" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="613.9" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="625.6" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="625.6" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="625.6" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="625.6" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="625.6" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="625.6" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="625.6" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="637.3" y="98.0" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="637.3" y="109.7" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="637.3" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="637.3" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="637.3" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="637.3" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="637.3" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="649.0" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="649.0" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="649.0" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="649.0" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="649.0" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="649.0" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="649.0" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <text x="660.7" y="88" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" fill="#687C9C">Dec</text>
+  <rect x="660.7" y="98.0" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="660.7" y="109.7" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="660.7" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="660.7" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="660.7" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="660.7" y="156.5" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="660.7" y="168.2" width="9.5" height="9.5" rx="2" fill="#0A3096"/>
+  <rect x="672.4" y="98.0" width="9.5" height="9.5" rx="2" fill="#0A3096"/>
+  <rect x="672.4" y="109.7" width="9.5" height="9.5" rx="2" fill="#B6D0FF"/>
+  <rect x="672.4" y="121.4" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="672.4" y="133.1" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="672.4" y="144.8" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="672.4" y="156.5" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <rect x="672.4" y="168.2" width="9.5" height="9.5" rx="2" fill="#E3EBF6"/>
+  <text x="40" y="117.7" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#687C9C">Mon</text>
+  <text x="40" y="141.1" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#687C9C">Wed</text>
+  <text x="40" y="164.5" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#687C9C">Fri</text>
+  <line x1="44" y1="188" x2="690" y2="188" stroke="#D2DFEF" stroke-width="1"/>
+  <text x="46" y="205" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" letter-spacing="1" fill="#687C9C">2026 MONTHLY VELOCITY</text>
+  <text x="688" y="205" text-anchor="end" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" fill="#687C9C">2025: 42  →  2026: 593</text>
+  <rect x="58.0" y="259.4" width="40.5" height="4.6" rx="3" fill="#1546C7"/>
+  <text x="78.2" y="278" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#687C9C">Jan</text>
+  <rect x="110.5" y="260.0" width="40.5" height="4.0" rx="3" fill="#1546C7"/>
+  <text x="130.8" y="278" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#687C9C">Feb</text>
+  <rect x="163.0" y="261.0" width="40.5" height="3.0" rx="3" fill="#1546C7"/>
+  <text x="183.2" y="278" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#687C9C">Mar</text>
+  <rect x="215.5" y="261.0" width="40.5" height="3.0" rx="3" fill="#1546C7"/>
+  <text x="235.8" y="278" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#687C9C">Apr</text>
+  <rect x="268.0" y="261.0" width="40.5" height="3.0" rx="3" fill="#1546C7"/>
+  <text x="288.2" y="278" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#687C9C">May</text>
+  <rect x="320.5" y="257.7" width="40.5" height="6.3" rx="3" fill="#1546C7"/>
+  <text x="340.8" y="278" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#687C9C">Jun</text>
+  <text x="340.8" y="252.7" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="7.5" font-weight="600" fill="#425573">46</text>
+  <rect x="373.0" y="252.6" width="40.5" height="11.4" rx="3" fill="#1546C7"/>
+  <text x="393.2" y="278" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#687C9C">Jul</text>
+  <text x="393.2" y="247.6" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="7.5" font-weight="600" fill="#425573">83</text>
+  <rect x="425.5" y="261.0" width="40.5" height="3.0" rx="3" fill="#1546C7"/>
+  <text x="445.8" y="278" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#687C9C">Aug</text>
+  <rect x="478.0" y="257.6" width="40.5" height="6.4" rx="3" fill="#1546C7"/>
+  <text x="498.2" y="278" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#687C9C">Sep</text>
+  <text x="498.2" y="252.6" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="7.5" font-weight="600" fill="#425573">47</text>
+  <rect x="530.5" y="259.2" width="40.5" height="4.8" rx="3" fill="#1546C7"/>
+  <text x="550.8" y="278" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#687C9C">Oct</text>
+  <rect x="583.0" y="260.2" width="40.5" height="3.8" rx="3" fill="#1546C7"/>
+  <text x="603.2" y="278" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#687C9C">Nov</text>
+  <rect x="635.5" y="232.0" width="40.5" height="32.0" rx="3" fill="#027DA8"/>
+  <text x="655.8" y="278" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" fill="#687C9C">Dec</text>
+  <text x="655.8" y="227.0" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="7.5" font-weight="600" fill="#027DA8">234</text>
+  <rect x="722" y="64" width="250" height="224" rx="12" fill="#FFFFFF" stroke="#D2DFEF" stroke-width="1"/>
+  <path d="M722,73 L722,64 L731,64 M963,64 L972,64 L972,73 M722,279 L722,288 L731,288 M963,288 L972,288 L972,279" stroke="#1546C7" stroke-width="1.2" stroke-linecap="square" opacity="0.72"/>
+
+  <text x="740" y="88" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="600" letter-spacing="1.1" fill="#687C9C">STREAK MONITOR</text>
+  <line x1="740" y1="98" x2="954" y2="98" stroke="#D2DFEF" stroke-width="1"/>
+  <text x="740" y="120" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" letter-spacing="0.8" fill="#687C9C">CURRENT STREAK</text>
+  <text x="740" y="134" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#425573">Starts on next commit</text>
+  <text x="954" y="130" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0B1528">0d</text>
+  <line x1="740" y1="144" x2="954" y2="144" stroke="#D2DFEF" stroke-width="0.8" opacity="0.7"/>
+  <text x="740" y="162" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" letter-spacing="0.8" fill="#687C9C">LONGEST STREAK</text>
+  <text x="740" y="176" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#425573">Jul 20–28, 2026</text>
+  <text x="954" y="172" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#1546C7">9d</text>
+  <line x1="740" y1="186" x2="954" y2="186" stroke="#D2DFEF" stroke-width="0.8" opacity="0.7"/>
+  <text x="740" y="204" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" letter-spacing="0.8" fill="#687C9C">BEST DAY</text>
+  <text x="740" y="218" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#425573">Dec 12, 2026</text>
+  <text x="954" y="214" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0B1528">158</text>
+  <line x1="740" y1="228" x2="954" y2="228" stroke="#D2DFEF" stroke-width="0.8" opacity="0.7"/>
+  <text x="740" y="246" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" letter-spacing="0.8" fill="#687C9C">ACTIVE DAYS</text>
+  <text x="740" y="260" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#425573">of 371 tracked days</text>
+  <text x="954" y="256" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0B1528">94</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="128" viewBox="0 0 1000 128" fill="none" role="img" aria-label="GitHub Metrics: 19 owned repos, 9 live deploys, 593 contributions in the last year, 9 day longest streak.">
+  <defs>
+  </defs>
+  <rect x="0.5" y="0.5" width="999" height="127" rx="16" fill="#F5F8FE" stroke="#D2DFEF" stroke-width="1"/>
+  <rect x="24.0" y="18" width="226.0" height="92" rx="11" fill="#FFFFFF" stroke="#D2DFEF" stroke-width="1"/>
+  <rect x="42.0" y="18" width="44" height="3" rx="1.5" fill="#1546C7"/>
+  <text x="42.0" y="44" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="1.1" fill="#687C9C">OWNED REPOS</text>
+  <text x="42.0" y="80" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#0B1528">19</text>
+  <text x="42.0" y="99" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#425573">+ 3 OSS forks · 22 public</text>
+  <rect x="266.0" y="18" width="226.0" height="92" rx="11" fill="#FFFFFF" stroke="#D2DFEF" stroke-width="1"/>
+  <rect x="284.0" y="18" width="44" height="3" rx="1.5" fill="#027DA8"/>
+  <text x="284.0" y="44" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="1.1" fill="#687C9C">LIVE DEPLOYS</text>
+  <text x="284.0" y="80" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#0B1528">9</text>
+  <text x="284.0" y="99" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#425573">Verified Vercel deployments</text>
+  <rect x="508.0" y="18" width="226.0" height="92" rx="11" fill="#FFFFFF" stroke="#D2DFEF" stroke-width="1"/>
+  <rect x="526.0" y="18" width="44" height="3" rx="1.5" fill="#1546C7"/>
+  <text x="526.0" y="44" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="1.1" fill="#687C9C">CONTRIBUTIONS</text>
+  <text x="526.0" y="80" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#0B1528">593</text>
+  <text x="526.0" y="99" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#425573">Last 12 mo · 94 active days</text>
+  <rect x="750.0" y="18" width="226.0" height="92" rx="11" fill="#FFFFFF" stroke="#D2DFEF" stroke-width="1"/>
+  <rect x="768.0" y="18" width="44" height="3" rx="1.5" fill="#027DA8"/>
+  <text x="768.0" y="44" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="1.1" fill="#687C9C">LONGEST STREAK</text>
+  <text x="768.0" y="80" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#0B1528">9d</text>
+  <text x="768.0" y="99" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#425573">Jul 20–28, 2026 · peak 158/d</text>
+</svg>

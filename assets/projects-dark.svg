@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="488" viewBox="0 0 1000 488" fill="none" role="img" aria-label="Featured projects: Incident-Triage-Agent, FinSight-AI, PulseTrace, lsm_engine, WorkQueue, offlineupi.">
+  <defs>
+  </defs>
+  <rect x="0.5" y="0.5" width="999" height="487" rx="16" fill="#0A1120" stroke="#1E3050" stroke-width="1"/>
+  <text x="28" y="34" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#38D1F2">FEATURED ARCHITECTURE</text>
+  <text x="972" y="34" text-anchor="end" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" letter-spacing="1" fill="#6780A3">06 / 19 OWNED REPOS  ·  LINKS BELOW</text>
+  <line x1="28" y1="48" x2="972" y2="48" stroke="#1E3050" stroke-width="1"/>
+  <rect x="28.0" y="66" width="463.0" height="126" rx="12" fill="#0F1A2E" stroke="#1E3050" stroke-width="1"/>
+  <rect x="28.0" y="82" width="3.5" height="28" rx="1.75" fill="#38D1F2"/>
+  <text x="46.0" y="91" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="600" letter-spacing="1" fill="#6780A3">01</text>
+  <text x="46.0" y="112" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#EEF4FF">Incident-Triage-Agent</text>
+  <rect x="396.5" y="82" width="78" height="21" rx="10.5" fill="#0D2A3A" stroke="#1B6380" stroke-width="1"/>
+  <text x="435.8" y="96" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.2" font-weight="700" letter-spacing="0.6" fill="#38D1F2">AI · LIVE</text>
+  <text x="46.0" y="134" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#9CB1D1">Autonomous on-call AI copilot gathering read-only logs, metrics</text>
+  <text x="46.0" y="150" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#9CB1D1">&amp; runbooks via pgvector with verified [EVID-] citation checks.</text>
+  <rect x="46.0" y="161" width="59" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="75.3" y="174.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">Java 21</text>
+  <rect x="111.7" y="161" width="71" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="147.1" y="174.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">Spring AI</text>
+  <rect x="189.6" y="161" width="65" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="222.0" y="174.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">pgvector</text>
+  <rect x="261.4" y="161" width="77" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="299.9" y="174.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">Gemini 2.5</text>
+  <rect x="509.0" y="66" width="463.0" height="126" rx="12" fill="#0F1A2E" stroke="#1E3050" stroke-width="1"/>
+  <rect x="509.0" y="82" width="3.5" height="28" rx="1.75" fill="#38D1F2"/>
+  <text x="527.0" y="91" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="600" letter-spacing="1" fill="#6780A3">02</text>
+  <text x="527.0" y="112" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#EEF4FF">FinSight-AI</text>
+  <rect x="877.5" y="82" width="78" height="21" rx="10.5" fill="#0D2A3A" stroke="#1B6380" stroke-width="1"/>
+  <text x="916.8" y="96" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.2" font-weight="700" letter-spacing="0.6" fill="#38D1F2">AI · LIVE</text>
+  <text x="527.0" y="134" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#9CB1D1">Stateful agentic invoice processing with Redis distributed locks,</text>
+  <text x="527.0" y="150" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#9CB1D1">Celery workers &amp; human-in-the-loop LangGraph checkpoints.</text>
+  <rect x="527.0" y="161" width="53" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="553.3" y="174.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">Python</text>
+  <rect x="586.6" y="161" width="59" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="616.0" y="174.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">FastAPI</text>
+  <rect x="652.3" y="161" width="71" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="687.8" y="174.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">LangGraph</text>
+  <rect x="730.2" y="161" width="46" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="753.4" y="174.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">Redis</text>
+  <rect x="28.0" y="208" width="463.0" height="126" rx="12" fill="#0F1A2E" stroke="#1E3050" stroke-width="1"/>
+  <rect x="28.0" y="224" width="3.5" height="28" rx="1.75" fill="#38D1F2"/>
+  <text x="46.0" y="233" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="600" letter-spacing="1" fill="#6780A3">03</text>
+  <text x="46.0" y="254" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#EEF4FF">PulseTrace</text>
+  <rect x="396.5" y="224" width="78" height="21" rx="10.5" fill="#0D2A3A" stroke="#1B6380" stroke-width="1"/>
+  <text x="435.8" y="238" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.2" font-weight="700" letter-spacing="0.6" fill="#38D1F2">AI · LIVE</text>
+  <text x="46.0" y="276" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#9CB1D1">High-concurrency incident observability platform with live SSE</text>
+  <text x="46.0" y="292" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#9CB1D1">streams, GitHub webhook sync &amp; Gemini root-cause diagnostics.</text>
+  <rect x="46.0" y="303" width="77" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="84.5" y="316.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">Next.js 16</text>
+  <rect x="130.0" y="303" width="77" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="168.5" y="316.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">TypeScript</text>
+  <rect x="214.0" y="303" width="53" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="240.3" y="316.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">Prisma</text>
+  <rect x="273.6" y="303" width="46" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="296.9" y="316.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">Redis</text>
+  <rect x="509.0" y="208" width="463.0" height="126" rx="12" fill="#0F1A2E" stroke="#1E3050" stroke-width="1"/>
+  <rect x="509.0" y="224" width="3.5" height="28" rx="1.75" fill="#2F7BFF"/>
+  <text x="527.0" y="233" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="600" letter-spacing="1" fill="#6780A3">04</text>
+  <text x="527.0" y="254" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#EEF4FF">lsm_engine</text>
+  <rect x="890.5" y="224" width="66" height="21" rx="10.5" fill="#12294F" stroke="#2F5491" stroke-width="1"/>
+  <text x="923.2" y="238" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.2" font-weight="700" letter-spacing="0.6" fill="#7CB4FF">SYSTEMS</text>
+  <text x="527.0" y="276" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#9CB1D1">Persistent, thread-safe LevelDB-style LSM Tree KV store in C++17</text>
+  <text x="527.0" y="292" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#9CB1D1">with SkipList MemTable, Write-Ahead Log &amp; SSTable compaction.</text>
+  <rect x="527.0" y="303" width="46" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="550.2" y="316.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">C++17</text>
+  <rect x="580.5" y="303" width="46" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="603.8" y="316.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">CMake</text>
+  <rect x="634.0" y="303" width="34" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="651.1" y="316.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">WAL</text>
+  <rect x="675.3" y="303" width="59" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="704.6" y="316.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">SSTable</text>
+  <rect x="28.0" y="350" width="463.0" height="126" rx="12" fill="#0F1A2E" stroke="#1E3050" stroke-width="1"/>
+  <rect x="28.0" y="366" width="3.5" height="28" rx="1.75" fill="#2F7BFF"/>
+  <text x="46.0" y="375" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="600" letter-spacing="1" fill="#6780A3">05</text>
+  <text x="46.0" y="396" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#EEF4FF">WorkQueue</text>
+  <rect x="416.0" y="366" width="59" height="21" rx="10.5" fill="#12294F" stroke="#2F5491" stroke-width="1"/>
+  <text x="445.5" y="380" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.2" font-weight="700" letter-spacing="0.6" fill="#7CB4FF">PINNED</text>
+  <text x="46.0" y="418" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#9CB1D1">Distributed background task processing system with decoupled</text>
+  <text x="46.0" y="434" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#9CB1D1">Spring Boot producer &amp; worker microservices backed by Redis.</text>
+  <rect x="46.0" y="445" width="40" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="66.2" y="458.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">Java</text>
+  <rect x="93.4" y="445" width="83" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="134.9" y="458.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">Spring Boot</text>
+  <rect x="183.5" y="445" width="46" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="206.8" y="458.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">Redis</text>
+  <rect x="237.0" y="445" width="53" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="263.3" y="458.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">Docker</text>
+  <rect x="509.0" y="350" width="463.0" height="126" rx="12" fill="#0F1A2E" stroke="#1E3050" stroke-width="1"/>
+  <rect x="509.0" y="366" width="3.5" height="28" rx="1.75" fill="#2F7BFF"/>
+  <text x="527.0" y="375" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="600" letter-spacing="1" fill="#6780A3">06</text>
+  <text x="527.0" y="396" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#EEF4FF">offlineupi</text>
+  <rect x="890.5" y="366" width="66" height="21" rx="10.5" fill="#12294F" stroke="#2F5491" stroke-width="1"/>
+  <text x="923.2" y="380" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.2" font-weight="700" letter-spacing="0.6" fill="#7CB4FF">SYSTEMS</text>
+  <text x="527.0" y="418" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#9CB1D1">Mesh-based offline UPI payment simulator with store-and-forward</text>
+  <text x="527.0" y="434" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#9CB1D1">gossip propagation, RSA encryption &amp; bridge-node settlement.</text>
+  <rect x="527.0" y="445" width="59" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="556.4" y="458.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">Java 21</text>
+  <rect x="592.7" y="445" width="83" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="634.2" y="458.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">Spring Boot</text>
+  <rect x="682.8" y="445" width="77" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="721.3" y="458.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">TypeScript</text>
+  <rect x="766.8" y="445" width="34" height="20" rx="5" fill="#14223B" stroke="#1E3050" stroke-width="0.9"/>
+  <text x="784.0" y="458.5" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8.5" font-weight="600" fill="#9CB1D1">RSA</text>
+</svg>
